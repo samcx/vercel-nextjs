@@ -11,7 +11,7 @@
     "format": "oxfmt --check"
   },
   "dependencies": {
-    "@vercel/functions": "^4.0.6",
+    "@vercel/functions": "^4.0.8",
     "@vercel/global-config": "^1.5.0",
     "ai": "^7.1.16",
     "next": "16.6.0-canary.28",
