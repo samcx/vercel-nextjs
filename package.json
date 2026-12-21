@@ -13,7 +13,7 @@
   "dependencies": {
     "@vercel/functions": "^4.0.8",
     "@vercel/global-config": "^1.5.0",
-    "ai": "^7.1.20",
+    "ai": "^7.1.22",
     "next": "16.6.0-canary.39",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
